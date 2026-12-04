@@ -1,1 +1,387 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Educandário Santo Antônio – Educação Infantil e Ensino Fundamental em Duque de Caxias</title>
+<meta name="description" content="Educandário Santo Antônio: Educação Infantil, Ensino Fundamental I e II na Rua Santo Antônio, 293, Vila São Luís, Duque de Caxias. Educação que transforma vidas.">
+<meta name="theme-color" content="#0b3b8c">
+<style>
+:root{
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --text:#142033;
+  --muted:#526178;
+  --line:#dce6f0;
+  --accent:#0f52ba;
+  --green:#0d9f6e;
+  --hero1:#082866;
+  --hero2:#0d8a68;
+  --zap:#12a150;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0d131d;
+    --card:#151e2c;
+    --text:#eef4fa;
+    --muted:#96a6bd;
+    --line:#253347;
+    --accent:#5ea0ff;
+    --green:#2fd199;
+    --hero1:#061a44;
+    --hero2:#095c46;
+    --zap:#2fbf71;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0d131d;
+  --card:#151e2c;
+  --text:#eef4fa;
+  --muted:#96a6bd;
+  --line:#253347;
+  --accent:#5ea0ff;
+  --green:#2fd199;
+  --hero1:#061a44;
+  --hero2:#095c46;
+  --zap:#2fbf71;
+  color-scheme:dark;
+}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
 
+/* HERO */
+.hero{background:linear-gradient(135deg,var(--hero1) 0%,#0f4ca8 52%,var(--hero2) 100%);color:#fff;padding:38px 0 48px}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:26px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:14px}
+.brand-svg{width:62px;height:62px;flex-shrink:0}
+.brand-txt strong{display:block;font-size:1.15rem;letter-spacing:.03em;line-height:1.15;text-transform:uppercase}
+.brand-txt span{font-size:.82rem;opacity:.88;letter-spacing:.04em}
+.ig-pill{background:rgba(255,255,255,.16);color:#fff;text-decoration:none;padding:7px 14px;border-radius:999px;font-size:.85rem;font-weight:600;border:1px solid rgba(255,255,255,.28)}
+.ig-pill:hover{background:rgba(255,255,255,.25)}
+
+h1{font-size:clamp(1.85rem,5vw,2.65rem);line-height:1.12;margin:0 0 14px;max-width:17em}
+.hero p{font-size:1.06rem;max-width:38em;opacity:.94;margin:0 0 22px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px}
+.chips span{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:5px 13px;font-size:.88rem;font-weight:500}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:600;text-decoration:none;cursor:pointer;border:none;font-size:.95rem}
+.btn.z{background:var(--zap);color:#fff;box-shadow:0 6px 18px rgba(18,161,80,.28)}
+.btn.s{border:1.5px solid rgba(255,255,255,.75);color:#fff;background:transparent}
+.btn.sm{padding:9px 16px;font-size:.86rem}
+
+/* NAVEGAÇÃO POR ABAS */
+.nav-tabs-wrap{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:100;box-shadow:0 4px 12px rgba(0,0,0,.05)}
+.nav-tabs{display:flex;gap:8px;overflow-x:auto;padding:12px 20px;max-width:960px;margin:0 auto;scrollbar-width:none}
+.nav-tabs::-webkit-scrollbar{display:none}
+.tab-btn{background:var(--bg);border:1px solid var(--line);color:var(--text);padding:8px 16px;border-radius:999px;font-size:.9rem;font-weight:600;white-space:nowrap;cursor:pointer;transition:all .2s ease}
+.tab-btn.active{background:linear-gradient(135deg,var(--accent),var(--green));color:#fff;border-color:transparent}
+
+.tab-content{display:none}
+.tab-content.active{display:block}
+
+section{padding:36px 0}
+h2{font-size:1.55rem;margin:0 0 6px}
+.lead{color:var(--muted);max-width:40em;margin:0 0 22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;justify-content:space-between}
+.card h3{margin:0 0 6px;font-size:1.12rem}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.when{margin:12px 0 16px;font-weight:600;color:var(--green);font-size:.92rem}
+.ico{font-size:1.65rem;margin-bottom:8px}
+.tag{display:inline-block;font-size:.75rem;font-weight:700;border-radius:999px;padding:3px 10px;margin-bottom:10px;background:var(--bg);border:1px solid var(--line);color:var(--accent);width:fit-content}
+
+/* DESTAQUES / BANNER CONQUISTA */
+.highlight-box{background:linear-gradient(135deg,rgba(15,82,186,.08),rgba(13,159,110,.10));border:1px solid var(--line);border-left:5px solid var(--green);border-radius:16px;padding:22px;margin-bottom:22px}
+.highlight-box h3{margin:0 0 6px;font-size:1.18rem;color:var(--text)}
+.highlight-box p{margin:0;color:var(--muted);font-size:.96rem}
+
+.loc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px}
+.loc-info strong{display:block;font-size:1.05rem;margin-bottom:2px}
+.loc-info span{color:var(--muted);font-size:.94rem}
+
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;overflow:hidden}
+summary{cursor:pointer;padding:15px 18px;font-weight:600;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";font-weight:700;color:var(--green);font-size:1.15rem;flex-shrink:0}
+details[open] summary::after{content:"－"}
+.det{padding:0 18px 16px;color:var(--muted);font-size:.95rem}
+
+footer{padding:28px 0;color:var(--muted);font-size:.86rem;text-align:center;border-top:1px solid var(--line);margin-top:40px}
+footer a{color:var(--accent);text-decoration:none;font-weight:600}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand">
+        <!-- Brasão SVG inspirado no átomo azul e verde do Educandário Santo Antônio -->
+        <svg class="brand-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Brasão Educandário Santo Antônio">
+          <defs>
+            <linearGradient id="esaGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#1456c8"/>
+              <stop offset="100%" stop-color="#16b978"/>
+            </linearGradient>
+          </defs>
+          <circle cx="50" cy="50" r="46" fill="url(#esaGrad)" stroke="#ffffff" stroke-width="3"/>
+          <g fill="none" stroke="#ffffff" stroke-width="2.6" opacity="0.95">
+            <ellipse cx="50" cy="46" rx="30" ry="11" transform="rotate(-30 50 46)"/>
+            <ellipse cx="50" cy="46" rx="30" ry="11" transform="rotate(30 50 46)"/>
+            <ellipse cx="50" cy="46" rx="11" ry="30"/>
+          </g>
+          <circle cx="50" cy="46" r="4.5" fill="#ffd43b"/>
+          <circle cx="26" cy="33" r="2.6" fill="#ffd43b"/>
+          <circle cx="74" cy="59" r="2.6" fill="#ffffff"/>
+          <text x="50" y="84" text-anchor="middle" font-family="system-ui,sans-serif" font-size="8.5" font-weight="800" letter-spacing="0.8" fill="#ffffff">ESA</text>
+        </svg>
+        <div class="brand-txt">
+          <strong>Educandário Santo Antônio</strong>
+          <span>Aprender hoje para conquistar o amanhã</span>
+        </div>
+      </div>
+      <a class="ig-pill" href="https://www.instagram.com/edusantoantonio/" target="_blank" rel="noopener">📸 @edusantoantonio</a>
+    </div>
+
+    <h1>Educação que transforma vidas na Vila São Luís.</h1>
+    <p>Formação completa da Educação Infantil ao Ensino Fundamental II, unindo acolhimento, base acadêmica sólida, esporte campeão e preparação para o futuro do seu filho.</p>
+
+    <div class="chips">
+      <span>🎓 Educação Infantil</span>
+      <span>📚 Fundamental I</span>
+      <span>🔬 Fundamental II</span>
+      <span>🥋 Judô Campeão</span>
+      <span>🏆 Nº 1 de Caxias no Intercolegial</span>
+    </div>
+
+    <div class="btns">
+      <a class="btn z" href="https://wa.me/5521980363477?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20matr%C3%ADculas%20no%20Educand%C3%A1rio%20Santo%20Ant%C3%B4nio." target="_blank" rel="noopener">Falar com a Secretaria (WhatsApp)</a>
+      <a class="btn s" href="https://www.google.com/maps/search/?api=1&query=Rua+Santo+Ant%C3%B4nio+293+Vila+S%C3%A3o+Lu%C3%ADs+Duque+de+Caxias" target="_blank" rel="noopener">📍 Como chegar</a>
+    </div>
+  </div>
+</header>
+
+<!-- BARRA DE ABAS -->
+<div class="nav-tabs-wrap">
+  <div class="nav-tabs">
+    <button class="tab-btn active" onclick="openTab(event, 'tab-ensino')">🎓 Segmentos & Matrículas</button>
+    <button class="tab-btn" onclick="openTab(event, 'tab-diferenciais')">🏆 Esporte & Diferenciais</button>
+    <button class="tab-btn" onclick="openTab(event, 'tab-escola')">🏫 A Escola & Localização</button>
+    <button class="tab-btn" onclick="openTab(event, 'tab-faq')">❓ Dúvidas Frequentes</button>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <!-- ABA 1: SEGMENTOS & MATRÍCULAS -->
+  <div id="tab-ensino" class="tab-content active">
+    <section>
+      <h2>Segmentos de Ensino</h2>
+      <p class="lead">Acompanhamento próximo em cada etapa da jornada escolar. Agende uma visita presencial para conhecer nossa estrutura e condições de matrícula.</p>
+
+      <div class="grid">
+        <div class="card">
+          <div>
+            <div class="ico">🧸</div>
+            <span class="tag">Primeiros Passos</span>
+            <h3>Educação Infantil</h3>
+            <p>Ambiente seguro, afetivo e estimulante para o desenvolvimento cognitivo, motor, social e criativo das crianças.</p>
+          </div>
+          <div>
+            <div class="when">Turnos Manhã e Tarde</div>
+            <a class="btn z sm" href="https://wa.me/5521980363477?text=Ol%C3%A1!%20Quero%20informa%C3%A7%C3%B5es%20sobre%20a%20Educa%C3%A7%C3%A3o%20Infantil." target="_blank" rel="noopener">Consultar vagas</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div>
+            <div class="ico">📖</div>
+            <span class="tag">1º ao 5º Ano</span>
+            <h3>Ensino Fundamental I</h3>
+            <p>Alfabetização sólida, estímulo à leitura, raciocínio lógico-matemático e formação de hábitos de estudo com atenção individualizada.</p>
+          </div>
+          <div>
+            <div class="when">Turnos Manhã e Tarde</div>
+            <a class="btn z sm" href="https://wa.me/5521980363477?text=Ol%C3%A1!%20Quero%20informa%C3%A7%C3%B5es%20sobre%20o%20Ensino%20Fundamental%20I." target="_blank" rel="noopener">Consultar vagas</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div>
+            <div class="ico">🔬</div>
+            <span class="tag">6º ao 9º Ano</span>
+            <h3>Ensino Fundamental II</h3>
+            <p>Aprofundamento nas disciplinas, preparação para avaliações externas, projetos interdisciplinares e base forte para o Ensino Médio e escolas técnicas.</p>
+          </div>
+          <div>
+            <div class="when">Turnos Manhã e Tarde</div>
+            <a class="btn z sm" href="https://wa.me/5521980363477?text=Ol%C3%A1!%20Quero%20informa%C3%A7%C3%B5es%20sobre%20o%20Ensino%20Fundamental%20II." target="_blank" rel="noopener">Consultar vagas</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding-top:0">
+      <h2>Onde estamos</h2>
+      <div class="loc">
+        <div class="loc-info">
+          <strong>📍 Rua Santo Antônio, 293 · Vila São Luís</strong>
+          <span>Duque de Caxias – RJ · Atendimento presencial na secretaria</span>
+        </div>
+        <a class="btn z sm" href="https://www.google.com/maps/search/?api=1&query=Rua+Santo+Ant%C3%B4nio+293+Vila+S%C3%A3o+Lu%C3%ADs+Duque+de+Caxias" target="_blank" rel="noopener">Abrir no Mapa ↗</a>
+      </div>
+    </section>
+  </div>
+
+  <!-- ABA 2: ESPORTE & DIFERENCIAIS -->
+  <div id="tab-diferenciais" class="tab-content">
+    <section>
+      <h2>Esporte Campeão & Diferenciais</h2>
+      <p class="lead">Muito além da sala de aula: disciplina, protagonismo estudantil e preparação de alto nível.</p>
+
+      <div class="highlight-box">
+        <h3>🏆 Nº 1 de Duque de Caxias no Intercolegial</h3>
+        <p>Em uma estreia histórica no <strong>42º Intercolegial</strong>, o Educandário Santo Antônio conquistou o <strong>1º lugar entre todas as escolas de Duque de Caxias</strong>, mostrando a força dos nossos alunos dentro e fora das quadras.</p>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <div>
+            <div class="ico">🥋</div>
+            <span class="tag">Terças e Quintas · Manhã e Tarde</span>
+            <h3>Judô Educandário Santo Antônio</h3>
+            <p>Equipe estudantil filiada com <strong>campeões estaduais, medalhistas brasileiros e atletas da Seleção Brasileira</strong> (incluindo destaque vice-campeão brasileiro), sob orientação da Sensei Maiara (3º Dan).</p>
+          </div>
+          <div style="margin-top:16px">
+            <a class="btn z sm" href="https://wa.me/5521981319968?text=Ol%C3%A1!%20Quero%20saber%20sobre%20as%20aulas%20de%20Jud%C3%B4%20no%20Educand%C3%A1rio%20Santo%20Ant%C3%B4nio." target="_blank" rel="noopener">Informações do Judô</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div>
+            <div class="ico">🎯</div>
+            <span class="tag">Parceria Pedagógica</span>
+            <h3>Preparatório & Reforço Escolar</h3>
+            <p>Em parceria com o <strong>Leal Concursos</strong> (Prof. Bruno Leal), oferecemos na própria escola reforço escolar no contraturno e preparação para Colégio Militar, CPM, Cefet, FAETEC e carreiras militares.</p>
+          </div>
+          <div style="margin-top:16px">
+            <a class="btn z sm" href="https://profbrunoleal.github.io/LealConcursos/" target="_blank" rel="noopener">Conhecer Preparatório ↗</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div>
+            <div class="ico">🤝</div>
+            <span class="tag">Comunidade Escolar</span>
+            <h3>Ambiente Familiar & Eventos</h3>
+            <p>Calendário ativo de integração com as famílias (Festa Junina, Dia das Mães, Dia dos Pais, feiras culturais e atividades esportivas) em um ambiente acolhedor e seguro.</p>
+          </div>
+          <div style="margin-top:16px">
+            <a class="btn z sm" href="https://www.instagram.com/edusantoantonio/" target="_blank" rel="noopener">Ver rotina no Instagram ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ABA 3: A ESCOLA & LOCALIZAÇÃO -->
+  <div id="tab-escola" class="tab-content">
+    <section>
+      <h2>Nossa Missão</h2>
+      <p class="lead">Tradição, proximidade com as famílias e compromisso com o futuro de cada aluno na Vila São Luís.</p>
+
+      <div class="grid" style="margin-bottom:24px">
+        <div class="card">
+          <div>
+            <div class="ico">🌱</div>
+            <h3>Acolhimento e Valores</h3>
+            <p>Acreditamos que cada aluno aprende melhor quando é conhecido pelo nome, respeitado em seu ritmo e incentivado a superar seus próprios limites.</p>
+          </div>
+        </div>
+        <div class="card">
+          <div>
+            <div class="ico">📐</div>
+            <h3>Ensino Forte na Base</h3>
+            <p>Foco no domínio real da leitura, escrita, interpretação e matemática desde os anos iniciais, preparando o estudante para os desafios do Ensino Médio e concursos.</p>
+          </div>
+        </div>
+      </div>
+
+      <h2>Endereço & Contato</h2>
+      <div class="loc">
+        <div class="loc-info">
+          <strong>Educandário Santo Antônio</strong>
+          <span>Rua Santo Antônio, 293 · Vila São Luís, Duque de Caxias – RJ</span><br>
+          <span>WhatsApp Secretaria: (21) 98036-3477 · Instagram: @edusantoantonio</span>
+        </div>
+        <div class="btns">
+          <a class="btn z sm" href="https://wa.me/5521980363477?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20visita%20ao%20Educand%C3%A1rio%20Santo%20Ant%C3%B4nio." target="_blank" rel="noopener">Agendar visita</a>
+          <a class="btn sm" style="background:var(--accent);color:#fff" href="https://www.google.com/maps/search/?api=1&query=Rua+Santo+Ant%C3%B4nio+293+Vila+S%C3%A3o+Lu%C3%ADs+Duque+de+Caxias" target="_blank" rel="noopener">Ver no Google Maps</a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ABA 4: DÚVIDAS FREQUENTES -->
+  <div id="tab-faq" class="tab-content">
+    <section>
+      <h2>Perguntas Frequentes</h2>
+      <p class="lead">Tire suas principais dúvidas sobre matrículas, turnos e atividades da escola.</p>
+
+      <details>
+        <summary>Como faço para agendar uma visita e conhecer a escola?</summary>
+        <div class="det">Basta clicar no botão de WhatsApp da secretaria nesta página e informar a série/ano desejado. Nossa equipe agenda um horário para apresentar as salas de aula, o pátio e a proposta pedagógica pessoalmente.</div>
+      </details>
+
+      <details>
+        <summary>Quais segmentos o Educandário Santo Antônio atende?</summary>
+        <div class="det">Atendemos Educação Infantil, Ensino Fundamental I (1º ao 5º ano) e Ensino Fundamental II (6º ao 9º ano), nos turnos da manhã e da tarde.</div>
+      </details>
+
+      <details>
+        <summary>Alunos de fora da escola também podem participar do Judô ou do curso preparatório?</summary>
+        <div class="det">Sim! Tanto a equipe de Judô quanto as turmas de reforço e preparatório (Leal Concursos) recebem alunos da escola e também estudantes da comunidade. Entre em contato pelo WhatsApp para consultar horários e vagas.</div>
+      </details>
+
+      <details>
+        <summary>Quais documentos são necessários para a matrícula?</summary>
+        <div class="det">Para efetivar a matrícula, solicitamos certidão de nascimento do aluno, documento de identidade e CPF do responsável financeiro, comprovante de residência, cartão de vacinação atualizado, fotos 3x4 e declaração de transferência/histórico escolar (para alunos a partir do 2º ano).</div>
+      </details>
+
+      <div class="btns" style="margin-top:22px">
+        <a class="btn z" href="https://wa.me/5521980363477?text=Ol%C3%A1!%20Li%20as%20informa%C3%A7%C3%B5es%20no%20site%20e%20gostaria%20de%20tirar%20uma%20d%C3%BAvida." target="_blank" rel="noopener">Falar agora com a Secretaria</a>
+      </div>
+    </section>
+  </div>
+
+</main>
+
+<footer>
+  © Educandário Santo Antônio · Rua Santo Antônio, 293 – Vila São Luís, Duque de Caxias – RJ<br>
+  <a href="https://www.instagram.com/edusantoantonio/" target="_blank" rel="noopener">@edusantoantonio</a> · <a href="https://wa.me/5521980363477" target="_blank" rel="noopener">WhatsApp (21) 98036-3477</a>
+</footer>
+
+<script>
+function openTab(evt, tabId) {
+  var contents = document.getElementsByClassName("tab-content");
+  for (var i = 0; i < contents.length; i++) {
+    contents[i].classList.remove("active");
+  }
+  var buttons = document.getElementsByClassName("tab-btn");
+  for (var i = 0; i < buttons.length; i++) {
+    buttons[i].classList.remove("active");
+  }
+  document.getElementById(tabId).classList.add("active");
+  evt.currentTarget.classList.add("active");
+}
+</script>
+
+</body>
+</html>
